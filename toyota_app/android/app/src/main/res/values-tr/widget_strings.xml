@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">CarCare hesabınıza güvenli erişim</string>
+    <string name="widget_vehicle_image">CarCare aracı</string>
+    <string name="widget_locked">Kilitli</string>
+    <string name="widget_unlocked">Kilidi açık</string>
+    <string name="widget_open">CarCare’i Aç</string>
+    <string name="widget_refresh">Araç durumunu yenile</string>
+    <string name="widget_sign_in_title">CarCare’e giriş yapın</string>
+    <string name="widget_sign_in_message">Araç durumunuzu görmek için hesabınıza giriş yapın.</string>
+    <string name="widget_sign_in">Giriş Yap</string>
+</resources>

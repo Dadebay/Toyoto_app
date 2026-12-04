@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CarCare</string>
+    <string name="widget_description">Secure access to your CarCare account</string>
+    <string name="widget_vehicle_image">CarCare vehicle</string>
+    <string name="widget_locked">Locked</string>
+    <string name="widget_unlocked">Unlocked</string>
+    <string name="widget_open">Open CarCare</string>
+    <string name="widget_refresh">Refresh vehicle status</string>
+    <string name="widget_refresh_symbol">↻</string>
+    <string name="widget_sign_in_title">Sign in to CarCare</string>
+    <string name="widget_sign_in_message">Sign in to see your vehicle status.</string>
+    <string name="widget_sign_in">Sign in</string>
+</resources>

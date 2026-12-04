@@ -1,0 +1,9 @@
+.DS_Store
+.claude/
+**/.idea/
+**/.dart_tool/
+**/build/
+**/Pods/
+**/node_modules/
+**/.gradle/
+**/.flutter-plugins-dependencies

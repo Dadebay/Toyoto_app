@@ -1,0 +1,34 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "carcare-bb2b7",
+          "appId": "1:256162440762:android:0a86d613c81a3df6a4b703",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "carcare-bb2b7",
+          "appId": "1:256162440762:ios:a74396ff420dadb6a4b703",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "carcare-bb2b7",
+          "configurations": {
+            "android": "1:256162440762:android:0a86d613c81a3df6a4b703",
+            "ios": "1:256162440762:ios:a74396ff420dadb6a4b703"
+          }
+        }
+      }
+    }
+  }
+}

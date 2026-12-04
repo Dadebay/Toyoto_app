@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-tr" viewBox="0 0 640 480">
+  <path fill="#e30a17" d="M0 0h640v480H0Z"/>
+  <circle cx="230" cy="240" r="96" fill="#fff"/>
+  <circle cx="260" cy="240" r="77" fill="#e30a17"/>
+  <path fill="#fff" d="m355 180 10.2 31.6h33.2l-26.9 19.5 10.3 31.6-26.8-19.6-26.9 19.6 10.3-31.6-26.9-19.5h33.3z"/>
+</svg>

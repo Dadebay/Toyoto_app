@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "256162440762",
+    "project_id": "carcare-bb2b7",
+    "storage_bucket": "carcare-bb2b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256162440762:android:0a86d613c81a3df6a4b703",
+        "android_client_info": {
+          "package_name": "com.gurbanov.carcare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "256162440762-86aeccd3hnmjsjlk252m21n4c7p8rh39.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gurbanov.carcare",
+            "certificate_hash": "abcdbc4b5193cdadc4f29c6f8b13cba5052ba4ba"
+          }
+        },
+        {
+          "client_id": "256162440762-q9rtl09mn30siuhlp5v253s19ltnd90k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIoTLDHdRzfguIpEQtUMeY5tQhDJK-Q88"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "256162440762-q9rtl09mn30siuhlp5v253s19ltnd90k.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "256162440762-ge25hjd13pqbc48lsnoq6016atls48h4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.gurbanov.carcare"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

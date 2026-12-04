@@ -1,0 +1,12 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Android adaptive-icon foreground layer: transparent background, generic
+       vehicle glyph only (paired with a solid-color background layer). -->
+  <path d="M46 122c0-7 5-12 12-13l10-1 12-16c3-4 8-6 13-6h26c5 0 10 2 13 6l12 16 10 1c7 1 12 6 12 13v9c0 4-3 7-7 7h-6a15 15 0 0 1-30 0H89a15 15 0 0 1-30 0h-6c-4 0-7-3-7-7v-9z"
+        fill="#F5F7FA"/>
+  <path d="M83 108l7-13c1.5-2.7 4.4-4.4 7.5-4.4h5c3.1 0 6 1.7 7.5 4.4l7 13H83z"
+        fill="#0E141C" fill-opacity="0.55"/>
+  <circle cx="74" cy="139" r="9" fill="#0E141C"/>
+  <circle cx="126" cy="139" r="9" fill="#0E141C"/>
+  <circle cx="74" cy="139" r="3.4" fill="#F5F7FA"/>
+  <circle cx="126" cy="139" r="3.4" fill="#F5F7FA"/>
+</svg>

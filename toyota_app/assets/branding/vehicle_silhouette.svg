@@ -1,0 +1,21 @@
+<svg width="480" height="220" viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg">
+  <!-- Original generic modern vehicle silhouette (crossover/sedan profile).
+       Deliberately generic: no grille pattern, badge, or manufacturer cues. -->
+  <g opacity="0.9">
+    <path d="M40 150c0-16 12-28 28-30l34-4 34-46c8-11 21-18 35-18h72c15 0 29 7 38 19l32 44 30 4c17 2 30 15 30 31v22c0 9-7 16-16 16h-16a34 34 0 0 1-68 0h-104a34 34 0 0 1-68 0H56c-9 0-16-7-16-16v-22z"
+          fill="#141922"/>
+    <path d="M40 150c0-16 12-28 28-30l34-4 34-46c8-11 21-18 35-18h72c15 0 29 7 38 19l32 44 30 4c17 2 30 15 30 31v22c0 9-7 16-16 16h-16a34 34 0 0 1-68 0h-104a34 34 0 0 1-68 0H56c-9 0-16-7-16-16v-22z"
+          fill="none" stroke="#4DA3FF" stroke-width="2.5" stroke-opacity="0.55"/>
+    <path d="M158 100l16-30c3.5-6.3 10.1-10.2 17.3-10.2h20c7.4 0 14.2 4 17.8 10.5l16.9 29.7H158z"
+          fill="#080B10"/>
+    <path d="M158 100l16-30c3.5-6.3 10.1-10.2 17.3-10.2h20c7.4 0 14.2 4 17.8 10.5l16.9 29.7H158z"
+          fill="none" stroke="#4DA3FF" stroke-width="2" stroke-opacity="0.6"/>
+    <line x1="211" y1="60" x2="211" y2="100" stroke="#4DA3FF" stroke-width="2" stroke-opacity="0.5"/>
+    <circle cx="128" cy="172" r="26" fill="#080B10"/>
+    <circle cx="128" cy="172" r="26" fill="none" stroke="#4DA3FF" stroke-width="3"/>
+    <circle cx="128" cy="172" r="9" fill="#4DA3FF"/>
+    <circle cx="326" cy="172" r="26" fill="#080B10"/>
+    <circle cx="326" cy="172" r="26" fill="none" stroke="#4DA3FF" stroke-width="3"/>
+    <circle cx="326" cy="172" r="9" fill="#4DA3FF"/>
+  </g>
+</svg>
